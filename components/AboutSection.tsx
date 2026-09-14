@@ -1,0 +1,9 @@
+const team = [
+  ['System architect', 'Core backend architecture'],
+  ['Mobile engineer', 'Camera logic and provenance'],
+  ['Full-stack developer', 'Interface engineering'],
+]
+
+export function AboutSection() {
+  return <section id="about" className="scroll-mt-20 bg-secondary"><div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32"><div className="grid gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24"><div><p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">About the project</p><h2 className="max-w-xl text-balance font-serif text-4xl font-bold tracking-tight text-primary sm:text-5xl">A sharper public record for everyday compliance.</h2><p className="mt-7 max-w-xl text-base leading-7 text-muted-foreground">Built for Smart India Hackathon 2026, e-Nirikshan replaces vague regulatory dashboards with clean, auditable evidentiary timelines. The project treats trust as a system property: every interpretation should be able to point back to what was actually captured.</p><div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold"><a className="text-primary underline underline-offset-4 hover:text-accent-foreground" href="https://www.sih.gov.in/" target="_blank" rel="noreferrer">SIH portal docs</a><a className="text-primary underline underline-offset-4 hover:text-accent-foreground" href="https://github.com/" target="_blank" rel="noreferrer">Project codebase</a></div></div><div><p className="mb-6 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">Team structure</p><div className="flex flex-col divide-y divide-border border-y border-border">{team.map(([role, contribution]) => <div key={role} className="flex flex-col gap-1 py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6"><span className="font-serif text-lg font-bold text-primary">{role}</span><span className="text-sm text-muted-foreground">{contribution}</span></div>)}</div></div></div></div></section>
+}
